@@ -1,5 +1,4 @@
 
-# SRS- Library management software
 
 > When debugging, novices insert corrective code;  
 > experts remove defective codes.  
@@ -11,7 +10,7 @@
 
 **Authors:**  
 
-- Prasenna venkatesh J S 
+- Prasanna venkatesh J S 
 
 - Mohammed Tariq  
 
