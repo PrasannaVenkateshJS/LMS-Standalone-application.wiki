@@ -6,17 +6,17 @@
 <!-- https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pinterest.com%2Fpin%2F435441857696678052%2F&psig=AOvVaw0NM8Hv_bviap1feHZ1mzNW&ust=1642693858725000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCKC8meaVvvUCFQAAAAAdAAAAABAD -->
 ---
 
-## SRS - Software Requirements specifications document
+## SRS - Software Requirements Specifications document
 
 **Authors:**  
 
-- Prasanna venkatesh J S 
+- Prasanna Venkatesh J S 
 
 - Mohammed Tariq  
 
 - Senthilnathan S  
 
-**Date:** (Date of the finalizd documentation)...  
+**Date:** (Date of the finalized documentation)...  
 
 **documentation version:** _`1.0.0`_  
 
@@ -24,17 +24,17 @@
 
 **Table of content:**  
 
-1. [Introduction](#Introduction)  
+1. [Introduction](#1.-Introduction)  
 
-    1.1 [Purpose](#Purpose)  
+    1.1 [Purpose](#1.1-Purpose)  
 
-    1.2 [Scope of the product](#Product-scope)  
+    1.2 [Scope of the product](#1.2-Product-scope)  
 
-    1.3 [Definition of Acronym](#Definition-of-Acronym)  
+    1.3 [Definition of Acronym](#1.3-Definition-of-Acronym)  
 
-    1.4 [Refereces](#Refereces)  
+    1.4 [Refereces](#1.4-Refereces)  
 
-    1.5 [Overview](#Overview)  
+    1.5 [Overview](#1.5-Overview)  
 
 ---
 
