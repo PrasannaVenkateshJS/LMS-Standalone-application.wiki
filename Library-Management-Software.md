@@ -34,13 +34,13 @@
 
   - [Definitions and Acronyms](#Definitions-and-Acronyms)  
 
-- [General discription](#General-discription)  
+- [General description](#General-discription)  
 
   - [Product perspective](#Product-perspective)
 
   - [Product function](#Product-function)  
 
-  - [user characteristic](#user-characteristic)
+  - [user characteristic](#User-characteristic)
 
   - [General constraints](#General-constraints)
 
@@ -86,7 +86,7 @@ The following acronyms will be referenced in the document:
 
 **DB** - **D**ata **B**ase  
 
-## General Description
+## General description
 
 ### Product Perspective
 
@@ -110,7 +110,7 @@ The perspective of this new product is to deliver a software where the informati
 
 - Can able to record the returned books.  
 
-### User Characteristics
+### User characteristics
 
 The users who would use this product will be the Admin, who basically plays an important role in the organisation, and the Librarian who keep track of all the books that have gone in and out of the library.  
 
@@ -172,7 +172,7 @@ The users who would use this product will be the Admin, who basically plays an i
 
 - LMS product shall handle expected and non-expected errors in ways that prevent loss in information and long downtime  period.  
 
-### Interfaces
+### Interface
 
 #### Hardware Interface
 
