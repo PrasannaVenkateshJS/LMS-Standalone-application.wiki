@@ -34,13 +34,13 @@
 
   - [Definitions and Acronyms](#Definitions-and-Acronyms)  
 
-- [General description](#General-discription)  
+- [General description](#General-description)  
 
   - [Product perspective](#Product-perspective)
 
   - [Product function](#Product-function)  
 
-  - [user characteristic](#User-characteristic)
+  - [user characteristics](#User-characteristics)
 
   - [General constraints](#General-constraints)
 
